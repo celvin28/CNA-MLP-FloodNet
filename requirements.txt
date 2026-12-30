@@ -1,0 +1,9 @@
+torch==2.11.0
+opencv-python==4.14.0.*
+timm
+numpy
+pandas
+matplotlib
+tqdm
+segmentation-models-pytorch==0.6.0
+transformers==5.20.2
