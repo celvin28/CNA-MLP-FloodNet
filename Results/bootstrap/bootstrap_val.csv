@@ -1,0 +1,8 @@
+CNA-MLP minus,selisih,CI bawah,CI atas,memuat nol
+SegFormer-B0,0.03,-0.46,0.54,True
+SegNeXt-T,0.01,-0.84,0.88,True
+SeaFormer-S,2.8,1.2,4.4,False
+DeepLabV3+,1.31,0.78,1.87,False
+SegFormer-B1,-0.8,-1.38,-0.15,False
+UPerNet,-0.87,-1.32,-0.42,False
+SegFormer-B2,-1.17,-1.74,-0.6,False

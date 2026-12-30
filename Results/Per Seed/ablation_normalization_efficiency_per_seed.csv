@@ -1,0 +1,11 @@
+model,seed,FPS,ms_per_image,total_time_s,total_time_min,time_without_validation_s
+GroupNorm (CNA-MLP),42,71,14.1,6694,111.6,6031
+GroupNorm (CNA-MLP),43,72.8,13.7,6694,111.6,6038
+GroupNorm (CNA-MLP),44,71.6,14,6677,111.3,6010
+GroupNorm (CNA-MLP),45,69.8,14.3,6743,112.4,6052
+GroupNorm (CNA-MLP),46,69.8,14.3,6689,111.5,6020
+BatchNorm,42,80.1,12.5,6599,110,5962
+BatchNorm,43,79.7,12.5,6660,111,5998
+BatchNorm,44,77.9,12.8,6753,112.5,6073
+BatchNorm,45,79,12.7,6573,109.5,5928
+BatchNorm,46,78.7,12.7,6654,110.9,5997

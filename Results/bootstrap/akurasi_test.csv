@@ -1,0 +1,9 @@
+model,mIoU9,std,mIoU10
+CNA-MLP,77.76,0.07,75.9
+SegFormer-B0,77.4,0.2,75.41
+SegNeXt-T,77.5,0.14,75.52
+SeaFormer-S,74.37,0.53,71.19
+DeepLabV3+,76.19,0.19,74.11
+SegFormer-B1,78.16,0.13,76.56
+UPerNet,78.1,0.11,76.88
+SegFormer-B2,78.56,0.22,76.71
